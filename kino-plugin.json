@@ -1,0 +1,390 @@
+{
+  "id": "theme-netflix-exact",
+  "name": "Netflix",
+  "version": "1.0.0",
+  "apiVersion": 26,
+  "entry": "plugin.js",
+  "icon": "icon.png",
+  "description": "Netflix: réplica fiel de la interfaz oficial de Netflix en Móvil y Android TV (negro puro #0A0A0A, rojo Netflix #E50914, botones blancos de acción principal, cápsulas translúcidas, héroe enmarcado y foco blanco nítido). No oficial. / Netflix: faithful replica of the official Netflix Mobile & Android TV UI (deep black #0A0A0A, Netflix red #E50914, crisp white primary buttons, translucent pills, framed hero and clean white focus). Unofficial.",
+  "author": "ElCompitaDanny",
+  "hosts": [],
+  "categories": [
+    "themes"
+  ],
+  "appThemes": [
+    {
+      "id": "netflix-exact",
+      "name": {
+        "es": "Netflix",
+        "en": "Netflix"
+      },
+      "colors": {
+        "accent": "#E50914",
+        "onAccent": "#FFFFFF",
+        "background": "#0A0A0A",
+        "surface": "#181818",
+        "surfaceHigh": "#2A2A2A",
+        "textPrimary": "#FFFFFF",
+        "textSecondary": "#B3B3B3",
+        "focus": "#FFFFFF",
+        "onFocus": "#141414",
+        "outline": "#404040",
+        "railPanel": "#121212",
+        "scrim": "#000000",
+        "border": "#2B2B2B",
+        "success": "#46D369",
+        "warning": "#F5C518",
+        "error": "#E50914",
+        "favorite": "#E50914"
+      },
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#141414",
+          "#0A0A0A",
+          "#000000"
+        ],
+        "angle": 180
+      },
+      "shape": {
+        "cardRadius": 10,
+        "channelRadius": 10,
+        "buttonRadius": 8,
+        "chipRadius": 20,
+        "dialogRadius": 14,
+        "inputRadius": 8,
+        "dialogBorder": 1,
+        "menuBorder": 1,
+        "headerBorder": 1,
+        "cardBorder": 1,
+        "panelBorder": 1,
+        "heroRadius": 16,
+        "railItemRadius": 20
+      },
+      "typography": {
+        "scale": 1.0,
+        "titleScale": 1.06,
+        "bodyScale": 1.0
+      },
+      "elevation": {
+        "cardShadow": 0.55,
+        "dialogShadow": 0.75,
+        "heroScrim": 0.88
+      },
+      "motion": {
+        "focusZoom": 1.07,
+        "crossfadeMs": 200,
+        "heroDrift": "on"
+      },
+      "player": {
+        "buttonScale": 1.0,
+        "playButtonScale": 1.15,
+        "seekBarScale": 1.1,
+        "labelScale": 1.0,
+        "buttonShape": "pill"
+      },
+      "experience": "full",
+      "pluginColors": "respect",
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#E50914",
+            "#B20710",
+            "#F40612",
+            "#D81F26"
+          ]
+        },
+        "shape.cardRadius": {
+          "min": 4,
+          "max": 16
+        },
+        "typography.scale": {
+          "min": 0.9,
+          "max": 1.12
+        },
+        "background": true
+      },
+      "style": {
+        "gloss": 0.15
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "solid",
+            "color": "#FFFFFF"
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#FFFFFF"
+          }
+        },
+        "buttonGhost": {
+          "fill": {
+            "type": "solid",
+            "color": "#262626"
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#454545"
+          }
+        },
+        "iconButton": {
+          "fill": {
+            "type": "solid",
+            "color": "#1F1F1F"
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#383838"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#FFFFFF"
+          },
+          "stroke": {
+            "width": 1.5,
+            "color": "#FFFFFF"
+          },
+          "glow": {
+            "color": "#FFFFFF",
+            "radius": 12,
+            "alpha": 0.22
+          }
+        },
+        "rail": {
+          "fill": {
+            "type": "solid",
+            "color": "#141414"
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#2E2E2E"
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#000000",
+            "radius": 10,
+            "alpha": 0.45
+          }
+        },
+        "cardFocus": {
+          "stroke": {
+            "width": 2.5,
+            "color": "#FFFFFF"
+          },
+          "glow": {
+            "color": "#FFFFFF",
+            "radius": 16,
+            "alpha": 0.28
+          }
+        },
+        "focus": {
+          "stroke": {
+            "width": 1.5,
+            "color": "#FFFFFF"
+          },
+          "glow": {
+            "color": "#FFFFFF",
+            "radius": 12,
+            "alpha": 0.24
+          }
+        },
+        "hero": {
+          "stroke": {
+            "width": 1,
+            "color": "#333333"
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "solid",
+            "color": "#E50914"
+          }
+        }
+      },
+      "tv": {
+        "layout": {
+          "hero": "framed",
+          "rail": "floating"
+        },
+        "shape": {
+          "heroRadius": 16,
+          "railItemRadius": 20
+        },
+        "surfaces": {
+          "rail": {
+            "fill": {
+              "type": "solid",
+              "color": "#141414"
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#2E2E2E"
+            }
+          },
+          "navActive": {
+            "fill": {
+              "type": "solid",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "width": 1.5,
+              "color": "#FFFFFF"
+            },
+            "glow": {
+              "color": "#FFFFFF",
+              "radius": 12,
+              "alpha": 0.22
+            }
+          },
+          "focus": {
+            "stroke": {
+              "width": 1.5,
+              "color": "#FFFFFF"
+            },
+            "glow": {
+              "color": "#FFFFFF",
+              "radius": 12,
+              "alpha": 0.24
+            }
+          },
+          "hero": {
+            "stroke": {
+              "width": 1,
+              "color": "#333333"
+            }
+          },
+          "cardFocus": {
+            "stroke": {
+              "width": 2.5,
+              "color": "#FFFFFF"
+            },
+            "glow": {
+              "color": "#FFFFFF",
+              "radius": 16,
+              "alpha": 0.28
+            }
+          }
+        }
+      },
+      "phone": {
+        "shape": {
+          "cardRadius": 8,
+          "buttonRadius": 6
+        },
+        "surfaces": {
+          "button": {
+            "fill": {
+              "type": "solid",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#FFFFFF"
+            }
+          },
+          "buttonGhost": {
+            "fill": {
+              "type": "solid",
+              "color": "#262626"
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#454545"
+            }
+          },
+          "iconButton": {
+            "fill": {
+              "type": "solid",
+              "color": "#1F1F1F"
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#383838"
+            }
+          },
+          "navActive": {
+            "fill": {
+              "type": "solid",
+              "color": "#E50914"
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#E50914"
+            }
+          },
+          "card": {
+            "glow": {
+              "color": "#000000",
+              "radius": 8,
+              "alpha": 0.4
+            }
+          },
+          "progress": {
+            "fill": {
+              "type": "solid",
+              "color": "#E50914"
+            }
+          }
+        }
+      },
+      "logo": {
+        "wordmark": {
+          "size": [
+            228,
+            80
+          ],
+          "paths": [
+            {
+              "d": "M 18 14 H 29 V 66 H 18 Z",
+              "fill": "#B20710"
+            },
+            {
+              "d": "M 45 14 H 56 V 66 H 45 Z",
+              "fill": "#B20710"
+            },
+            {
+              "d": "M 18 14 H 29.5 L 56 66 H 44.5 Z",
+              "fill": "#E50914"
+            },
+            {
+              "d": "M 74 18 H 84 V 43 L 98 30 H 110 L 94 45 L 111 64 H 99 L 84 48 V 64 H 74 Z M 117 30 H 127 V 64 H 117 Z M 117 17 H 127 V 25 H 117 Z",
+              "fill": "textPrimary"
+            },
+            {
+              "d": "M 139 64 V 30 H 149 V 35 Q 154 29 162 29 Q 174 29 174 43 V 64 H 164 V 45 Q 164 38 157 38 Q 149 38 149 46 V 64 Z M 201 29.5 Q 218 29.5 218 47 Q 218 64.5 201 64.5 Q 184 64.5 184 47 Q 184 29.5 201 29.5 Z M 201 38 Q 193 38 193 47 Q 193 56 201 56 Q 209 56 209 47 Q 209 38 201 38 Z",
+              "fill": "textPrimary"
+            }
+          ]
+        },
+        "mark": {
+          "size": [
+            64,
+            64
+          ],
+          "paths": [
+            {
+              "d": "M 15 8 H 26 V 56 H 15 Z",
+              "fill": "#B20710"
+            },
+            {
+              "d": "M 38 8 H 49 V 56 H 38 Z",
+              "fill": "#B20710"
+            },
+            {
+              "d": "M 15 8 H 26 L 49 56 H 38 Z",
+              "fill": "#E50914"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
