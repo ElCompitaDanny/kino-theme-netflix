@@ -1,11 +1,11 @@
 {
   "id": "theme-netflix-exact",
   "name": "Netflix",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Netflix: réplica fiel de la interfaz oficial de Netflix en Móvil y Android TV (negro puro #0A0A0A, rojo Netflix #E50914, botones blancos de acción principal, cápsulas translúcidas, héroe enmarcado y foco blanco nítido). No oficial. / Netflix: faithful replica of the official Netflix Mobile & Android TV UI (deep black #0A0A0A, Netflix red #E50914, crisp white primary buttons, translucent pills, framed hero and clean white focus). Unofficial.",
+  "description": "Netflix: réplica fiel de la interfaz oficial de Netflix en Móvil y Android TV (negro puro #0A0A0A, rojo Netflix #E50914, botones blancos de acción principal, cápsulas carbón con texto blanco legible y logotipo ribbon). No oficial. / Netflix: faithful replica of the official Netflix Mobile & Android TV UI (deep black #0A0A0A, Netflix red #E50914, white primary action buttons, readable charcoal pills and ribbon wordmark). Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -26,8 +26,8 @@
         "surfaceHigh": "#2A2A2A",
         "textPrimary": "#FFFFFF",
         "textSecondary": "#B3B3B3",
-        "focus": "#FFFFFF",
-        "onFocus": "#141414",
+        "focus": "#2A2A2A",
+        "onFocus": "#FFFFFF",
         "outline": "#404040",
         "railPanel": "#121212",
         "scrim": "#000000",
@@ -145,16 +145,16 @@
         "navActive": {
           "fill": {
             "type": "solid",
-            "color": "#FFFFFF"
+            "color": "#2A2A2A"
           },
           "stroke": {
             "width": 1.5,
-            "color": "#FFFFFF"
+            "color": "#E50914"
           },
           "glow": {
-            "color": "#FFFFFF",
-            "radius": 12,
-            "alpha": 0.22
+            "color": "#E50914",
+            "radius": 14,
+            "alpha": 0.32
           }
         },
         "rail": {
@@ -188,12 +188,12 @@
         "focus": {
           "stroke": {
             "width": 1.5,
-            "color": "#FFFFFF"
+            "color": "#E50914"
           },
           "glow": {
-            "color": "#FFFFFF",
+            "color": "#E50914",
             "radius": 12,
-            "alpha": 0.24
+            "alpha": 0.28
           }
         },
         "hero": {
@@ -219,6 +219,26 @@
           "railItemRadius": 20
         },
         "surfaces": {
+          "button": {
+            "fill": {
+              "type": "solid",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#FFFFFF"
+            }
+          },
+          "buttonGhost": {
+            "fill": {
+              "type": "solid",
+              "color": "#262626"
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#454545"
+            }
+          },
           "rail": {
             "fill": {
               "type": "solid",
@@ -232,27 +252,27 @@
           "navActive": {
             "fill": {
               "type": "solid",
-              "color": "#FFFFFF"
+              "color": "#2A2A2A"
             },
             "stroke": {
               "width": 1.5,
-              "color": "#FFFFFF"
+              "color": "#E50914"
             },
             "glow": {
-              "color": "#FFFFFF",
-              "radius": 12,
-              "alpha": 0.22
+              "color": "#E50914",
+              "radius": 14,
+              "alpha": 0.32
             }
           },
           "focus": {
             "stroke": {
               "width": 1.5,
-              "color": "#FFFFFF"
+              "color": "#E50914"
             },
             "glow": {
-              "color": "#FFFFFF",
+              "color": "#E50914",
               "radius": 12,
-              "alpha": 0.24
+              "alpha": 0.28
             }
           },
           "hero": {
