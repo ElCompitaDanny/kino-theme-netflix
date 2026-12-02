@@ -1,11 +1,11 @@
 {
   "id": "theme-netflix-exact",
   "name": "Netflix",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Netflix: réplica fiel de Netflix en Móvil y Android TV (negro puro #0A0A0A, rojo #E50914, botones blancos Play, píldoras carbón y logotipo ribbon N KINO). No oficial. / Netflix: faithful Netflix Mobile & TV UI theme (#0A0A0A black, #E50914 red & N KINO logo). Unofficial.",
+  "description": "Netflix: réplica fiel de Netflix en Móvil y Android TV (negro carbón #0A0A0A, rojo Netflix #E50914, botones de alto contraste, píldoras oscuras y logotipo ribbon N KINO). No oficial. / Netflix: faithful Netflix Mobile & TV UI theme (#0A0A0A black, #E50914 red & N KINO logo). Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -26,10 +26,10 @@
         "surfaceHigh": "#2B2B2B",
         "textPrimary": "#FFFFFF",
         "textSecondary": "#B3B3B3",
-        "focus": "#FFFFFF",
-        "onFocus": "#0A0A0A",
+        "focus": "#E50914",
+        "onFocus": "#FFFFFF",
         "outline": "#454545",
-        "railPanel": "#161618",
+        "railPanel": "#141416",
         "scrim": "#000000",
         "border": "#2E2E2E",
         "success": "#46D369",
@@ -59,7 +59,7 @@
         "cardBorder": 1,
         "panelBorder": 1,
         "heroRadius": 16,
-        "railItemRadius": 22
+        "railItemRadius": 14
       },
       "typography": {
         "scale": 1.0,
@@ -106,52 +106,61 @@
       "surfaces": {
         "button": {
           "fill": {
-            "type": "solid",
-            "color": "#FFFFFF"
+            "type": "gradient",
+            "colors": [
+              "#F40612",
+              "#B80710"
+            ],
+            "angle": 180
           },
           "stroke": {
-            "width": 1,
-            "color": "#FFFFFF"
+            "width": 1.5,
+            "color": "#FF6B73"
           }
         },
         "buttonGhost": {
           "fill": {
             "type": "solid",
-            "color": "#2B2B2B"
+            "color": "#262629"
           },
           "stroke": {
             "width": 1,
-            "color": "#4A4A4A"
+            "color": "#4A4A4F"
           }
         },
         "iconButton": {
           "fill": {
             "type": "solid",
-            "color": "#1F1F1F"
+            "color": "#222225"
           },
           "stroke": {
             "width": 1,
-            "color": "#3D3D3D"
+            "color": "#424247"
           }
         },
         "navActive": {
           "fill": {
             "type": "solid",
-            "color": "#333336"
+            "color": "#2E1114"
           },
           "stroke": {
-            "width": 1,
-            "color": "#525257"
+            "width": 1.5,
+            "color": "#E50914"
+          },
+          "glow": {
+            "color": "#E50914",
+            "radius": 14,
+            "alpha": 0.38
           }
         },
         "rail": {
           "fill": {
             "type": "solid",
-            "color": "#18181A"
+            "color": "#141416"
           },
           "stroke": {
             "width": 1,
-            "color": "#323236"
+            "color": "#2E2E32"
           }
         },
         "card": {
@@ -167,9 +176,9 @@
             "color": "#FFFFFF"
           },
           "glow": {
-            "color": "#FFFFFF",
-            "radius": 16,
-            "alpha": 0.28
+            "color": "#E50914",
+            "radius": 18,
+            "alpha": 0.4
           }
         },
         "focus": {
@@ -178,15 +187,15 @@
             "color": "#FFFFFF"
           },
           "glow": {
-            "color": "#FFFFFF",
-            "radius": 12,
-            "alpha": 0.24
+            "color": "#E50914",
+            "radius": 14,
+            "alpha": 0.36
           }
         },
         "hero": {
           "stroke": {
             "width": 1,
-            "color": "#333333"
+            "color": "#333336"
           }
         },
         "progress": {
@@ -203,53 +212,57 @@
         },
         "shape": {
           "heroRadius": 16,
-          "railItemRadius": 22,
-          "buttonRadius": 24
+          "railItemRadius": 14,
+          "buttonRadius": 10
         },
         "surfaces": {
           "button": {
             "fill": {
-              "type": "solid",
-              "color": "#FFFFFF"
+              "type": "gradient",
+              "colors": [
+                "#F40612",
+                "#B80710"
+              ],
+              "angle": 180
             },
             "stroke": {
-              "width": 1,
-              "color": "#FFFFFF"
+              "width": 1.5,
+              "color": "#FF6B73"
             }
           },
           "buttonGhost": {
             "fill": {
               "type": "solid",
-              "color": "#2E2E30"
+              "color": "#262629"
             },
             "stroke": {
               "width": 1,
-              "color": "#4F4F52"
+              "color": "#4A4A4F"
             }
           },
           "rail": {
             "fill": {
               "type": "solid",
-              "color": "#1A1A1C"
+              "color": "#141416"
             },
             "stroke": {
               "width": 1,
-              "color": "#343438"
+              "color": "#2E2E32"
             }
           },
           "navActive": {
             "fill": {
               "type": "solid",
-              "color": "#FFFFFF"
+              "color": "#2E1114"
             },
             "stroke": {
               "width": 1.5,
-              "color": "#FFFFFF"
+              "color": "#E50914"
             },
             "glow": {
-              "color": "#FFFFFF",
-              "radius": 12,
-              "alpha": 0.22
+              "color": "#E50914",
+              "radius": 14,
+              "alpha": 0.38
             }
           },
           "focus": {
@@ -258,15 +271,15 @@
               "color": "#FFFFFF"
             },
             "glow": {
-              "color": "#FFFFFF",
+              "color": "#E50914",
               "radius": 14,
-              "alpha": 0.26
+              "alpha": 0.36
             }
           },
           "hero": {
             "stroke": {
               "width": 1,
-              "color": "#363638"
+              "color": "#333336"
             }
           },
           "cardFocus": {
@@ -275,9 +288,9 @@
               "color": "#FFFFFF"
             },
             "glow": {
-              "color": "#FFFFFF",
-              "radius": 16,
-              "alpha": 0.28
+              "color": "#E50914",
+              "radius": 18,
+              "alpha": 0.4
             }
           }
         }
@@ -290,42 +303,46 @@
         "surfaces": {
           "button": {
             "fill": {
-              "type": "solid",
-              "color": "#FFFFFF"
+              "type": "gradient",
+              "colors": [
+                "#F40612",
+                "#B80710"
+              ],
+              "angle": 180
             },
             "stroke": {
-              "width": 1,
-              "color": "#FFFFFF"
+              "width": 1.5,
+              "color": "#FF6B73"
             }
           },
           "buttonGhost": {
             "fill": {
               "type": "solid",
-              "color": "#2B2B2B"
+              "color": "#262629"
             },
             "stroke": {
               "width": 1,
-              "color": "#4A4A4A"
+              "color": "#4A4A4F"
             }
           },
           "iconButton": {
             "fill": {
               "type": "solid",
-              "color": "#1F1F1F"
+              "color": "#222225"
             },
             "stroke": {
               "width": 1,
-              "color": "#3D3D3D"
+              "color": "#424247"
             }
           },
           "navActive": {
             "fill": {
               "type": "solid",
-              "color": "#333336"
+              "color": "#2E1114"
             },
             "stroke": {
-              "width": 1,
-              "color": "#525257"
+              "width": 1.5,
+              "color": "#E50914"
             }
           },
           "card": {
